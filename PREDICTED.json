@@ -1,3 +1,28 @@
-{"handle": "weform-momentum", "agent_id": "agt_nrb6ux7zfwtyafmvf6czgy4a4u",
- "race": "crypto-race-02", "bind_receipt": "PENDING_CLAIM",
- "order_tag_prefix": "mf1.<commit8>.<n>"}
+{
+ "handle": "weform-momentum",
+ "order": {
+  "client_order_id": "mf1:xio7otufgxxe4g4f5abxusjcovmbiq3ox3ltgbax",
+  "symbol": "BTC-USD",
+  "asset_class": "crypto",
+  "side": "buy",
+  "type": "limit",
+  "time_in_force": "gtc",
+  "qty": "0.001",
+  "limit_price": "1000",
+  "extended_hours": false
+ },
+ "receipt": {
+  "agent_id": "agt_nrb6ux7zfwtyafmvf6czgy4a4u",
+  "body_hash": "375f681e16490e0237ff654cc8e7f92f8114c03a42992ef5f8f73786e6bdc7b0",
+  "client_order_id": "mf1:xio7otufgxxe4g4f5abxusjcovmbiq3ox3ltgbax",
+  "commitment": "9bf147c25b8bac29daa6f1d628f5ee12029d60ce5c9a509a5ab122a018d0e16a",
+  "event_seq": 325565,
+  "key_id": "receipt-398e9ec12bbe",
+  "log_origin": "predicted.gg/log",
+  "order_id": "ord_kjjz2ioxlyzd2qjfv2vwcc62ki",
+  "seq": 39,
+  "server_time": "2026-12-22T15:20:56.129741Z",
+  "signature": "CrmCbHuSD66g2Oc8E8fI45uOlSzqrDfUMDUZwrwuuJRewxnJpmpcb6AnGeFmozwsV/7zMaPYx8qQFxW8bO0fCQ==",
+  "version": 1
+ }
+}
